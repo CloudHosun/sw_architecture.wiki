@@ -1,0 +1,19 @@
+Layerd pattern
+ : 이 패턴은 n-티어 아키텍쳐 패턴이라고도 불린다. 
+   이는 하위 모듈들의 그룹으로 나눌 수 있는 구조화된 프로그램에서 사용할 수 있다. 
+   각 하위 모듈들은 특정한 수준의 추상화를 제공한다. 각 계층은 다음 상위 계층에 서비스를 제공한다.
+  
+  presentation layer - UI 계층이라고도 함.
+  Application layer - Service layer 라고도 함.
+  Business logic layer - Domain layer 라고도 함.
+  Data access layer - Persistence layer 라고도 함. 
+
+ - 활용 : 일반적인 데스크톱 애플리케이션
+          E-Commerce 웹 애플리케이션 
+
+ - 장점 : 하위 레이어는 다른 상위 레이어에 의해 사용된다. 
+          레이어 표준화가 쉬우며 레이어 수준을 정의하기가 수월하다.
+          레이어를 변경해도 다른 레이어에는 영향을 끼치지 않는다.
+ 
+   단점 : 광범위한 적용이 어렵다. 
+          특정 상황에서는 특정 레이어가 불필요할 수도 있다.
